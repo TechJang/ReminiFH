@@ -1,13 +1,13 @@
 # CLAUDE.md — AI Assistant Guide for ReminiFH
 
-> Last updated: 2026-02-02
+> Last updated: 2026-02-09
 > Repository: TechJang/ReminiFH
 
 ## Project Overview
 
-**ReminiFH** is a new project under initial development. The repository is currently in its bootstrapping phase with no source code committed yet.
+**ReminiFH** is a greenfield project under initial development by the TechJang organization. No source code has been committed yet — the repository is in its bootstrapping phase awaiting tech stack selection and initial codebase setup.
 
-**Status:** Empty repository — awaiting initial codebase setup.
+**Status:** Bootstrapping — no source code, build system, or dependencies defined.
 
 ---
 
@@ -19,7 +19,7 @@ ReminiFH/
 └── CLAUDE.md        # This file — AI assistant guidelines
 ```
 
-> This section should be updated as the project structure takes shape.
+The repository currently contains only this documentation file. Update this section as the project structure takes shape (e.g., `src/`, `tests/`, config files).
 
 ---
 
@@ -27,12 +27,15 @@ ReminiFH/
 
 ### Prerequisites
 
-No dependencies have been defined yet. Update this section when the project's tech stack is established (e.g., `package.json`, `requirements.txt`, `go.mod`, etc.).
+No dependencies or tech stack have been defined yet. When the project's stack is established, update this section with:
+- Required runtime (e.g., Node.js 20+, Python 3.12+, Go 1.22+)
+- Package manager (e.g., npm, pip, cargo)
+- Any system-level dependencies
 
 ### Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/TechJang/ReminiFH.git
 cd ReminiFH
 # Install dependencies once defined
 ```
@@ -58,6 +61,7 @@ No linting or formatting tools configured yet.
 - Feature branches use the pattern: `claude/<description>-<id>`
 - Develop on your assigned branch; do not push directly to `main`
 - Create pull requests for review before merging
+- Current active branch: `claude/add-claude-documentation-bT94z`
 
 ### Commit Conventions
 
@@ -65,12 +69,19 @@ No linting or formatting tools configured yet.
 - Use imperative mood in subject line (e.g., "Add feature" not "Added feature")
 - Keep the subject line under 72 characters
 - Reference issue numbers when applicable
+- Commits are signed using SSH keys (GPG format set to SSH)
 
 ### Pull Requests
 
 - Summarize changes with bullet points
 - Include a test plan
 - Link to relevant issues
+
+### Git Configuration
+
+- Signed commits are enforced via SSH key signing
+- Remote: `origin` points to the TechJang/ReminiFH repository
+- Always push with: `git push -u origin <branch-name>`
 
 ---
 
@@ -83,6 +94,7 @@ No linting or formatting tools configured yet.
 3. **No phantom features** — Don't add features, refactor code, or make improvements beyond what was asked.
 4. **Security first** — Be careful not to introduce vulnerabilities (command injection, XSS, SQL injection, etc.).
 5. **No secrets in commits** — Never commit `.env` files, credentials, API keys, or other sensitive data.
+6. **Update this file** — When the tech stack is chosen or significant architectural decisions are made, update the relevant sections of this document.
 
 ### Code Style
 
@@ -103,42 +115,48 @@ No linting or formatting tools configured yet.
 - Verify that new code doesn't break existing tests
 - Add tests for new functionality when a test framework exists
 
+### Dependency Management
+
+- Do not add dependencies without clear justification
+- Prefer standard library solutions when they are sufficient
+- When adding a dependency, verify it is actively maintained and widely used
+
 ---
 
 ## Architecture & Design Decisions
 
-> This section should be populated as architectural decisions are made. Use it to document:
-> - Choice of framework/language and rationale
-> - Key design patterns in use
-> - Module boundaries and responsibilities
-> - Data flow and state management approach
-> - External service integrations
+No architectural decisions have been made yet. When the tech stack is selected, document:
+- Choice of framework/language and rationale
+- Key design patterns in use
+- Module boundaries and responsibilities
+- Data flow and state management approach
+- External service integrations
 
 ---
 
 ## Common Tasks Reference
 
-> Populate this section with frequently used commands as they are established:
->
-> | Task | Command |
-> |------|---------|
-> | Install dependencies | TBD |
-> | Run dev server | TBD |
-> | Run tests | TBD |
-> | Build for production | TBD |
-> | Lint code | TBD |
-> | Format code | TBD |
+No commands are available yet. Populate this table as tooling is configured:
+
+| Task | Command |
+|------|---------|
+| Install dependencies | TBD |
+| Run dev server | TBD |
+| Run tests | TBD |
+| Build for production | TBD |
+| Lint code | TBD |
+| Format code | TBD |
 
 ---
 
 ## Troubleshooting
 
-> Document common issues and their resolutions here as they are encountered.
+No known issues yet. Document common problems and their resolutions here as they are encountered.
 
 ---
 
 ## Notes
 
-- This is a greenfield repository. The CLAUDE.md should be updated incrementally as the project evolves.
+- This is a greenfield repository. Update CLAUDE.md incrementally as the project evolves.
 - When the tech stack is chosen and initial code is committed, revisit every section of this document to fill in concrete details.
 - Keep this file as the single source of truth for AI assistants working on this codebase.
